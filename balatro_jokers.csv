@@ -1,0 +1,151 @@
+Name,Effect,Cost,Rarity,Type,min1,max1,avg1,min2,max2,avg2
+Joker,+4 Mult,2,Common,m,4.00,4.00,4.00,0.00,0.00,0.00
+Greedy Joker,Played cards with Diamond suit give +3 Mult when scored,5,Common,m,0.00,15.00,9.00,0.00,0.00,0.00
+Lusty Joker,Played cards with Heart suit give +3 Mult when scored,5,Common,m,0.00,15.00,9.00,0.00,0.00,0.00
+Wrathful Joker,Played cards with Spade suit give +3 Mult when scored,5,Common,m,0.00,15.00,9.00,0.00,0.00,0.00
+Gluttonous Joker,Played cards with Club suit give +3 Mult when scored,5,Common,m,0.00,15.00,9.00,0.00,0.00,0.00
+Jolly Joker,+8 Mult if played hand contains a Pair,3,Common,m,0.00,8.00,8.00,0.00,0.00,0.00
+Zany Joker,+12 Mult if played hand contains a Three of a Kind,4,Common,m,0.00,12.00,12.00,0.00,0.00,0.00
+Mad Joker,+10 Mult if played hand contains a Two Pair,4,Common,m,0.00,10.00,10.00,0.00,0.00,0.00
+Crazy Joker,+12 Mult if played hand contains a Straight,4,Common,m,0.00,12.00,8.00,0.00,0.00,0.00
+Droll Joker,+10 Mult if played hand contains a Flush,4,Common,m,0.00,10.00,10.00,0.00,0.00,0.00
+Sly Joker,+50 Chips if played hand contains a Pair,3,Common,c,0.00,50.00,50.00,0.00,0.00,0.00
+Wily Joker,+100 Chips if played hand contains a Three of a Kind,4,Common,c,0.00,100.00,100.00,0.00,0.00,0.00
+Clever Joker,+80 Chips if played hand contains a Two Pair,4,Common,c,0.00,80.00,80.00,0.00,0.00,0.00
+Devious Joker,+100 Chips if played hand contains a Straight,4,Common,c,0.00,100.00,67.00,0.00,0.00,0.00
+Crafty Joker,+80 Chips if played hand contains a Flush,4,Common,c,0.00,80.00,80.00,0.00,0.00,0.00
+Half Joker,+20 Mult if played hand contains 3 or fewer cards,5,Common,m,0.00,20.00,20.00,0.00,0.00,0.00
+Joker Stencil,X1 Mult for each empty Joker slot (Currently X1),8,Uncommon,x,1.00,5.00,3.00,0.00,0.00,0.00
+Four Fingers,All Flushes and Straights can be made with 4 cards,7,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Mime,Retrigger all card held in hand abilities,5,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Credit Card,Go up to -$20 in debt,1,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+Ceremonial Dagger,"When Blind is selected, destroy Joker to the right and permanently add double its sell value to this Mult (Currently +0 Mult)",6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Banner,+30 Chips for each remaining discard,5,Common,c,0.00,90.00,60.00,0.00,0.00,0.00
+Mystic Summit,+15 Mult when 0 discards remaining,5,Common,m,0.00,15.00,15.00,0.00,0.00,0.00
+Marble Joker,Adds one Stone card to the deck when Blind is selected,6,Uncommon,d,0.00,0.00,0.00,0.00,0.00,0.00
+Loyalty Card,X4 Mult every 6 hands played (5 remaining),5,Uncommon,x,1.00,4.00,1.50,0.00,0.00,0.00
+8 Ball,1 in 4 chance for each played 8 to create a Tarot card when scored (Must have room),5,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+Misprint,+0-23 Mult,4,Common,m,0.00,23.00,11.50,0.00,0.00,0.00
+Dusk,Retrigger all played cards in final hand of the round,5,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Raised Fist,Adds double the rank of lowest ranked card held in hand to Mult,5,Common,m,0.00,22.00,10.00,0.00,0.00,0.00
+Chaos the Clown,1 free Reroll per shop,4,Common,e,4.00,4.00,4.00,0.00,0.00,0.00
+Fibonacci,"Each played Ace, 2, 3, 5, or 8 gives +8 Mult when scored",8,Uncommon,m,0.00,40.00,16.00,0.00,0.00,0.00
+Steel Joker,Gives X0.2 Mult for each Steel Card in your full deck (Currently X1 Mult),7,Uncommon,x,1.00,inf,1.40,0.00,0.00,0.00
+Scary Face,Played face cards give +30 Chips when scored,4,Common,c,0.00,150.00,105.00,0.00,0.00,0.00
+Abstract Joker,+3 Mult for each Joker card (Currently +0 Mult),4,Common,m,0.00,15.00,12.00,0.00,0.00,0.00
+Delayed Gratification,Earn $2 per discard if no discards are used by end of the round,4,Common,e,0.00,6.00,4.00,0.00,0.00,0.00
+Hack,"Retrigger each played 2, 3, 4, or 5",6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Pareidolia,All cards are considered face cards,5,Uncommon,d,0.00,0.00,0.00,0.00,0.00,0.00
+Gros Michel,+15 Mult (1 in 6 chance this is destroyed at end of round),5,Common,m,15.00,15.00,15.00,0.00,0.00,0.00
+Even Steven,Played cards with even rank give +4 Mult when scored,4,Common,m,0.00,20.00,16.00,0.00,0.00,0.00
+Odd Todd,Played cards with odd rank give +31 Chips when scored,4,Common,c,0.00,155.00,124.00,0.00,0.00,0.00
+Scholar,Played Aces give +20 Chips and +4 Mult when scored,4,Common,cm,0.00,100.00,50.00,0.00,20.00,10.00
+Business Card,Played face cards have a 1 in 2 chance to give $2 when scored,4,Common,e,0.00,10.00,4.00,0.00,0.00,0.00
+Supernova,Adds the number of times poker hand has been played this run to Mult,5,Common,m,0.00,inf,10.00,0.00,0.00,0.00
+Ride the Bus,Gains +1 Mult per consecutive hand without a scoring face card (Currently +0 Mult),6,Common,m,0.00,inf,10.00,0.00,0.00,0.00
+Space Joker,1 in 4 chance to upgrade level of played poker hand,5,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Egg,Gains $3 of sell value at end of round,4,Common,e,0.00,3.00,3.00,0.00,0.00,0.00
+Burglar,"When Blind is selected, gain +3 Hands and lose all discards",6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Blackboard,X3 Mult if all cards held in hand are Spades or Clubs,6,Uncommon,x,1.00,3.00,2.00,0.00,0.00,0.00
+Runner,Gains +15 Chips if played hand contains a Straight (Currently +0 Chips),5,Common,c,0.00,inf,60.00,0.00,0.00,0.00
+Ice Cream,+100 Chips (-5 Chips for every hand played),5,Common,c,5.00,100.00,50.00,0.00,0.00,0.00
+DNA,"If first hand of round has only 1 card, add a permanent copy to deck and draw it",8,Rare,d,0.00,0.00,0.00,0.00,0.00,0.00
+Splash,Every played card counts in scoring,3,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+Blue Joker,+2 Chips for each remaining card in deck (Currently +104 Chips),5,Common,c,0.00,inf,70.00,0.00,0.00,0.00
+Sixth Sense,"If first hand of round is a single 6, destroy it and create a Spectral card (Must have room)",6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Constellation,Gains X0.1 Mult every time a Planet card is used (Currently X1 Mult),6,Uncommon,x,1.00,inf,1.50,0.00,0.00,0.00
+Hiker,Every played card permanently gains +5 Chips when scored,5,Uncommon,c,0.00,inf,45.00,0.00,0.00,0.00
+Faceless Joker,Earn $5 if 3 or more face cards are discarded at the same time,4,Common,e,0.00,15.00,7.50,0.00,0.00,0.00
+Green Joker,"+1 Mult per hand played, -1 Mult per discard (Currently +0 Mult)",4,Common,m,0.00,inf,5.00,0.00,0.00,0.00
+Superposition,Create a Tarot card if hand contains an Ace and a Straight (Must have room),4,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+To Do List,Earn $4 if poker hand is a specific type (changes each round),4,Common,e,0.00,16.00,6.00,0.00,0.00,0.00
+Cavendish,X3 Mult (1 in 1000 chance this card is destroyed at end of round),4,Common,x,3.00,3.00,3.00,0.00,0.00,0.00
+Card Sharp,X3 Mult if played poker hand has already been played this round,6,Uncommon,x,1.00,3.00,2.33,0.00,0.00,0.00
+Red Card,Gains +3 Mult when any Booster Pack is skipped (Currently +0 Mult),5,Common,m,0.00,inf,9.00,0.00,0.00,0.00
+Madness,"When Small or Big Blind selected, gain X0.5 Mult and destroy random Joker (Currently X1 Mult)",7,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Square Joker,Gains +4 Chips if played hand has exactly 4 cards (Currently 0 Chips),4,Common,c,0.00,inf,48.00,0.00,0.00,0.00
+Séance,"If poker hand is a Straight Flush, create random Spectral card (Must have room)",6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Riff-Raff,"When Blind selected, create 2 Common Jokers (Must have room)",6,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+Vampire,"Gains X0.1 Mult per scoring Enhanced card played, removes Enhancement (Currently X1 Mult)",7,Uncommon,x,1.00,inf,1.60,0.00,0.00,0.00
+Shortcut,Allows Straights to be made with gaps of 1 rank,7,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Hologram,Gains X0.25 Mult when a playing card is added to deck (Currently X1 Mult),7,Uncommon,x,1.00,inf,1.75,0.00,0.00,0.00
+Vagabond,Create a Tarot card if hand is played with $4 or less,8,Rare,s,0.00,0.00,0.00,0.00,0.00,0.00
+Baron,Each King held in hand gives X1.5 Mult,8,Rare,x,1.00,17.09,2.25,0.00,0.00,0.00
+Cloud 9,Earn $1 for each 9 in full deck at end of round,7,Uncommon,e,0.00,inf,5.00,0.00,0.00,0.00
+Rocket,"Earn $1 at end of round, payout increases by $2 when Boss Blind defeated",6,Uncommon,e,1.00,inf,5.00,0.00,0.00,0.00
+Obelisk,Gains X0.2 Mult per consecutive hand without most played hand (Currently X1 Mult),8,Rare,x,1.00,inf,1.40,0.00,0.00,0.00
+Midas Mask,All played face cards become Gold cards when scored,7,Uncommon,d,0.00,0.00,0.00,0.00,0.00,0.00
+Luchador,Sell this card to disable current Boss Blind,5,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Photograph,First played face card gives X2 Mult when scored,5,Common,x,0.00,2.00,2.00,0.00,0.00,0.00
+Gift Card,Add $1 of sell value to every Joker and Consumable at end of round,6,Uncommon,e,0.00,5.00,5.00,0.00,0.00,0.00
+Turtle Bean,"+5 hand size, reduces by 1 each round",6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Erosion,+4 Mult per card below starting deck size (Currently +0 Mult),6,Uncommon,m,0.00,204.00,12.00,0.00,0.00,0.00
+Reserved Parking,Each face card held has 1 in 2 chance to give $1,6,Common,e,0.00,28.00,4.00,0.00,0.00,0.00
+Mail-In Rebate,Earn $5 for each discarded rank (changes each round),4,Common,e,0.00,15.00,7.50,0.00,0.00,0.00
+To the Moon,Earn extra $1 interest per $5 at end of round,5,Uncommon,e,0.00,20.00,4.50,0.00,0.00,0.00
+Hallucination,1 in 2 chance to create Tarot card when Booster opened (Must have room),4,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+Fortune Teller,+1 Mult per Tarot card used this run (Currently +0),6,Common,m,0.00,inf,12.00,0.00,0.00,0.00
+Juggler,+1 hand size,4,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+Drunkard,+1 discard each round,4,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+Stone Joker,+25 Chips per Stone Card in deck (Currently +0 Chips),6,Uncommon,c,0.00,inf,50.00,0.00,0.00,0.00
+Golden Joker,Earn $4 at end of round,6,Common,e,4.00,4.00,4.00,0.00,0.00,0.00
+Lucky Cat,Gains X0.25 Mult when Lucky card triggers (Currently X1 Mult),6,Uncommon,x,1.00,inf,1.50,0.00,0.00,0.00
+Baseball Card,Uncommon Jokers each give X1.5 Mult,8,Rare,x,1.00,5.06,2.25,0.00,0.00,0.00
+Bull,+2 Chips per $1 you have (Currently +0 Chips),6,Uncommon,c,0.00,inf,60.00,0.00,0.00,0.00
+Diet Cola,Sell to create free Double Tag,6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Trading Card,"If first discard has 1 card, destroy it and earn $3",6,Uncommon,e,0.00,3.00,3.00,0.00,0.00,0.00
+Flash Card,Gains +2 Mult per shop reroll (Currently +0 Mult),5,Uncommon,m,0.00,inf,6.00,0.00,0.00,0.00
+Popcorn,+20 Mult (-4 Mult per round),5,Common,m,4.00,20.00,12.00,0.00,0.00,0.00
+Spare Trousers,Gains +2 Mult if hand contains Two Pair (Currently +0 Mult),6,Uncommon,m,0.00,inf,20.00,0.00,0.00,0.00
+Ancient Joker,Each played card of specific suit gives X1.5 Mult (changes each round),8,Rare,x,1.00,7.59,2.25,0.00,0.00,0.00
+Ramen,"X2 Mult, loses X0.01 Mult per card discarded",6,Uncommon,x,1.00,2.00,1.50,0.00,0.00,0.00
+Walkie Talkie,Each played 10 or 4 gives +10 Chips and +4 Mult,4,Common,cm,0.00,50.00,30.00,0.00,20.00,12.00
+Seltzer,Retrigger all cards played for next 10 hands,6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Castle,Gains +3 Chips per discarded suit (changes each round),6,Uncommon,c,0.00,inf,54.00,0.00,0.00,0.00
+Smiley Face,Played face cards give +5 Mult,4,Common,m,0.00,25.00,17.50,0.00,0.00,0.00
+Campfire,"Gains X0.25 Mult per card sold, resets on Boss defeat (Currently X1 Mult)",9,Rare,x,1.00,inf,1.75,0.00,0.00,0.00
+Golden Ticket,Played Gold cards earn $4 when scored,5,Common,e,0.00,80.00,,0.00,0.00,0.00
+Mr. Bones,"Prevents Death if 25% of required chips scored, self destructs",5,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Acrobat,X3 Mult on final hand of round,6,Uncommon,x,1.00,3.00,1.67,0.00,0.00,0.00
+Sock and Buskin,Retrigger all played face cards,6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Swashbuckler,Adds sell value of other Jokers to Mult (Currently +1 Mult),4,Common,m,0.00,inf,14.00,0.00,0.00,0.00
+Troubadour,"+2 hand size, -1 hand each round",6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Certificate,Add random playing card with random seal to hand at round start,6,Uncommon,d,0.00,0.00,0.00,0.00,0.00,0.00
+Smeared Joker,"Hearts/Diamonds same suit, Spades/Clubs same suit",7,Uncommon,d,0.00,0.00,0.00,0.00,0.00,0.00
+Throwback,X0.25 Mult per Blind skipped this run (Currently X1 Mult),6,Uncommon,x,1.00,inf,1.25,0.00,0.00,0.00
+Hanging Chad,Retrigger first played scoring card 2 additional times,4,Common,s,0.00,0.00,0.00,0.00,0.00,0.00
+Rough Gem,Diamond cards earn $1 when scored,7,Uncommon,e,0.00,20.00,8.00,0.00,0.00,0.00
+Bloodstone,1 in 2 chance for Hearts to give X1.5 Mult,7,Uncommon,x,1.00,7.59,2.25,0.00,0.00,0.00
+Arrowhead,Spade cards give +50 Chips when scored,7,Uncommon,c,0.00,250.00,200.00,0.00,0.00,0.00
+Onyx Agate,Club cards give +7 Mult when scored,7,Uncommon,m,0.00,35.00,28.00,0.00,0.00,0.00
+Glass Joker,Gains X0.75 Mult per Glass Card destroyed (Currently X1 Mult),6,Uncommon,x,1.00,inf,1.75,0.00,0.00,0.00
+Showman,"Joker, Tarot, Planet, Spectral may appear multiple times",5,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Flower Pot,X3 Mult if hand contains all four suits,6,Uncommon,x,1.00,3.00,2.00,0.00,0.00,0.00
+Blueprint,Copies ability of Joker to the right,10,Rare,s,0.00,0.00,0.00,0.00,0.00,0.00
+Wee Joker,Gains +8 Chips when each played 2 is scored (Currently +0 Chips),8,Rare,c,0.00,inf,80.00,0.00,0.00,0.00
+Merry Andy,"+3 discards each round, -1 hand size",7,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Oops! All 6s,Doubles all listed probabilities,4,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+The Idol,Each played specific rank of suit gives X2 Mult (changes each round),6,Uncommon,x,1.00,32.00,4.00,0.00,0.00,0.00
+Seeing Double,X2 Mult if hand has Club and other suit scoring card,6,Uncommon,x,1.00,2.00,1.67,0.00,0.00,0.00
+Matador,Earn $8 if hand triggers Boss Blind ability,7,Uncommon,e,0.00,32.00,4.00,0.00,0.00,0.00
+Hit the Road,Gains X0.5 Mult per Jack discarded this round (Currently X1 Mult),8,Rare,x,1.00,7.50,2.50,0.00,0.00,0.00
+The Duo,X2 Mult if hand contains Pair,8,Rare,x,1.00,2.00,2.00,0.00,0.00,0.00
+The Trio,X3 Mult if hand contains Three of a Kind,8,Rare,x,1.00,3.00,3.00,0.00,0.00,0.00
+The Family,X4 Mult if hand contains Four of a Kind,8,Rare,x,1.00,4.00,2.00,0.00,0.00,0.00
+The Order,X3 Mult if hand contains Straight,8,Rare,x,1.00,3.00,2.33,0.00,0.00,0.00
+The Tribe,X2 Mult if hand contains Flush,8,Rare,x,1.00,2.00,2.00,0.00,0.00,0.00
+Stuntman,"+250 Chips, -2 hand size",7,Rare,s,0.00,0.00,0.00,0.00,0.00,0.00
+Invisible Joker,"After 2 rounds, sell to duplicate random Joker (Removes Negative)",8,Rare,s,0.00,0.00,0.00,0.00,0.00,0.00
+Brainstorm,Copies ability of leftmost Joker,10,Rare,s,0.00,0.00,0.00,0.00,0.00,0.00
+Satellite,Earn $1 per unique Planet used this run at end of round,6,Uncommon,e,0.00,12.00,6.00,0.00,0.00,0.00
+Shoot the Moon,Each Queen held gives +13 Mult,5,Common,m,0.00,91.00,32.50,0.00,0.00,0.00
+Driver's License,X3 Mult if at least 16 Enhanced cards in deck,7,Rare,x,1.00,3.00,2.00,0.00,0.00,0.00
+Cartomancer,Create Tarot card when Blind selected (Must have room),6,Uncommon,s,0.00,0.00,0.00,0.00,0.00,0.00
+Astronomer,Planet cards and Celestial Packs in shop are free,8,Uncommon,e,0.00,inf,6.00,0.00,0.00,0.00
+Burnt Joker,Upgrade level of first discarded poker hand each round,8,Rare,s,0.00,0.00,0.00,0.00,0.00,0.00
+Bootstraps,+2 Mult per $5 you have (Currently +0 Mult),7,Uncommon,m,0.00,inf,14.00,0.00,0.00,0.00
+Canio,Gains X1 Mult when face card destroyed (Currently X1 Mult),20,Legendary,x,1.00,inf,2.50,0.00,0.00,0.00
+Triboulet,Played Kings and Queens give X2 Mult when scored,20,Legendary,x,1.00,32.00,8.00,0.00,0.00,0.00
+Yorick,Gains X1 Mult every 23 cards discarded (Currently X1 Mult),20,Legendary,x,1.00,inf,3.00,0.00,0.00,0.00
+Chicot,Disables effect of every Boss Blind,20,Legendary,s,0.00,0.00,0.00,0.00,0.00,0.00
+Perkeo,Creates Negative copy of random consumable at end of shop,20,Legendary,s,0.00,0.00,0.00,0.00,0.00,0.00
